@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- META -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Invitación al casamiento de Katniss y Peeta"
+    />
+    <!-- OTROS -->
+    <title>Katniss & Peeta - Nuestra Boda</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+    <!-- fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- ===== PRE-PANTALLA CINEMATOGRÁFICA ===== -->
+    <div id="preloader">
+      <div class="preloader-content">
+        <h2 class="preloader-text">14.03.2126</h2>
+        <button id="enter-site" type="button">
+          <div class="envelope">
+            <div class="back"></div>
+
+            <div class="left"></div>
+            <div class="right"></div>
+            <div class="bottom"></div>
+
+            <div class="flap"></div>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===== NAVEGADOR ===== -->
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#ceremonia">Evento</a></li>
+        <li><a href="#regalos">Regalos</a></li>
+        <li><a href="#confirmacion">Asistencia</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== HEADER / HERO ===== -->
+    <header id="hero">
+      <div class="hero-content">
+        <p class="hero-subtitle">¡Nos casamos!</p>
+        <h1 class="hero-title">Katniss &amp; Peeta</h1>
+        <p class="hero-date">14/03/2126</p>
+      </div>
+    </header>
+
+    <!-- MUSICA DE FONDO -->
+    <div class="music-container">
+      <audio id="bg-music" autoplay loop>
+        <source
+          src="./assets/music/Horn of Plenty - Anthem of the Unified Districts of Panem.mp3"
+          type="audio/mpeg"
+        />
+      </audio>
+      <button id="music-toggle" aria-label="Música">▶</button>
+    </div>
+
+    <main>
+      <!-- ===== CUENTA REGRESIVA ===== -->
+      <section id="countdown" class="animate-on-scroll">
+        <h2>¡Se acerca el gran día!</h2>
+        <div class="countdown-container">
+          <div>
+            <span class="number" id="days">00</span>
+            <span class="label">Días</span>
+          </div>
+          <div>
+            <span class="number" id="hours">00</span>
+            <span class="label">Horas</span>
+          </div>
+          <div>
+            <span class="number" id="minutes">00</span>
+            <span class="label">Minutos</span>
+          </div>
+          <div>
+            <span class="number" id="seconds">00</span>
+            <span class="label">Segundos</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CARROUSEL #1===== -->
+      <section class="carousel">
+        <div class="animate-on-scroll">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <div class="carousel-slide">
+                <img src="assets/img/foto6.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto7.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto8.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto9.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto0.jpg" />
+              </div>
+              <!-- DUPLICADAS -->
+              <div class="carousel-slide">
+                <img src="assets/img/foto6.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto9.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto8.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto7jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto0.jpg" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CEREMONIA ===== -->
+      <section id="ceremonia" class="animate-on-scroll">
+        <img src="assets/img/favicon.png" alt="" />
+        <h2>Ceremonia</h2>
+        <p class="ceremonia-fecha">14 de Marzo 2126</p>
+        <p class="ceremonia-hora">13:30 hs</p>
+        <p class="ceremonia-lugar">Catedral Heavensbee - Capitolio</p>
+        <p>Direccion falsa 1232</p>
+        <a href="https://www.google.com/maps/" target="_blank" class="btn"
+          >Ver ubicación</a
+        >
+      </section>
+
+      <!-- ===== BRINDIS ===== -->
+      <section id="brindis" class="animate-on-scroll">
+        <img src="assets/img/brindis.jpg" alt="" />
+        <h2>Brindis</h2>
+        <p>
+          Al finalizar la ceremonia compartiremos un brindis en el show de
+          Caesar Flickerman!
+        </p>
+      </section>
+
+      <!-- ===== FIESTA ===== -->
+      <section id="fiesta" class="animate-on-scroll">
+        <img src="assets/img/novioynovia.jpg" alt="" />
+        <h2>Fiesta</h2>
+        <p>Concluido el brindis, los esperamos para seguir festejando.</p>
+        <p class="fiesta-lugar">Mansion Presidencial - El Capitolio</p>
+        <a href="https://www.google.com/maps" target="_blank" class="btn"
+          >Ver ubicación</a
+        >
+      </section>
+
+      <!-- ===== CARROUSEL #2 ===== -->
+      <section class="carousel">
+        <div class="animate-on-scroll">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <div class="carousel-slide">
+                <img src="assets/img/foto1.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto2.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto3.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto4.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto5.jpg" />
+              </div>
+              <!-- DUPLICADAS -->
+              <div class="carousel-slide">
+                <img src="assets/img/foto1.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto2.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto3.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto4.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto5.jpg" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== REGALOS ===== -->
+      <section id="regalos">
+        <img src="assets/img/regalo.jpg" alt="" />
+        <h2>Regalos</h2>
+        <p>
+          Si deseas hacernos un presente, podes hacerlo llegar a través de
+          nuestros sponsors.
+        </p>
+        <button class="btn" id="toggle-regalos">Ver datos bancarios</button>
+        <div id="datos-regalos" class="regalos-box hidden">
+          <p>
+            Alias: <strong id="alias">Boda.katniss.peeta</strong>
+            <button class="copy-btn" data-copy="alias">Copiar</button>
+          </p>
+          <p>
+            CVU: <strong id="cbu">5408648646403541651615354683183</strong>
+            <button class="copy-btn btn" data-copy="cbu">Copiar</button>
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== DRESS CODE ===== -->
+      <section id="dress-code" class="animate-on-scroll">
+        <img src="assets/img/monio.jpg" alt="" />
+        <h2>Dress Code - Elegante</h2>
+      </section>
+
+      <!-- ===== CARROUSEL #3===== -->
+      <section class="carousel">
+        <div class="animate-on-scroll">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <div class="carousel-slide">
+                <img src="assets/img/foto6.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto7.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto8.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto9.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto0.jpg" />
+              </div>
+              <!-- DUPLICADAS -->
+              <div class="carousel-slide">
+                <img src="assets/img/foto6.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto9.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto8.jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto7jpg" />
+              </div>
+              <div class="carousel-slide">
+                <img src="assets/img/foto0.jpg" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONFIRMACIÓN ===== -->
+      <section id="confirmacion" class="animate-on-scroll">
+        <h2>Confirmación de asistencia</h2>
+        <h3>Antes del 05/02/2126</h3>
+
+        <form id="rsvp-form">
+          <div class="form-group">
+            <label for="nombre">Nombre y apellido</label>
+            <input type="text" id="nombre" required />
+          </div>
+
+          <div class="form-group">
+            <label for="asistencia">¿Asistís?</label>
+            <select id="asistencia" required>
+              <option value="">Seleccionar</option>
+              <option value="si">Sí</option>
+              <option value="no">No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="alimentacion">Alimentación</label>
+            <select id="alimentacion">
+              <option value="normal">Regular</option>
+              <option value="vegetariano">Vegetariano/a</option>
+              <option value="vegano">Vegano/a</option>
+              <option value="celiaco">Celíaco/a</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="comentarios">Comentarios</label>
+            <textarea id="comentarios"></textarea>
+          </div>
+
+          <button type="submit" class="btn">Confirmar</button>
+        </form>
+
+        <!-- mensaje de espera -->
+        <div id="loader" class="loader hidden">
+          <div class="spinner"></div>
+          <p>Enviando confirmación...</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Con amor, Katniss &amp; Peeta</p>
+    </footer>
+
+    <!-- mensaje de confirmacion -->
+    <div id="toast" class="toast hidden"></div>
+  </body>
+</html>
